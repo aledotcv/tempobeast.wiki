@@ -32,7 +32,3 @@ Our TEMPOBEAST client will not artificially limit you on regards of how long you
 * Do always try to compress your audio files while preserving as much quality as possible.
 * Do consider avoiding offensive/harsh content, it may be a wise thing to do.
 * Unless done for attack mitigation concerns, do consider avoiding excessive logging (such as "IP xxx.yyy.zz has played A song B times). If you're going to practice this, maintain transparency with your users by stating these actions.
-
-
-## For more assistance
-Join our discord server: https://discord.gg/fJTA6bTaDq
