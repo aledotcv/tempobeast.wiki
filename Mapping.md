@@ -82,7 +82,7 @@ The outcomes of a level can be:
 
 The example track/level 1 contains a [fx.json](https://github.com/aledotcv/tempobeast/blob/main/music/1/fx.json) file. When you open the file, you'll be able to easily understand its structure and functionality. For now, the only visual effect available is changing background colors. If enough people request it, I'll gladly add more options.
 
-Do bear in mind however, that since the JSON is being sent through a header, you'll be limited by the **8kb header size cap of HTTP.**
+Do bear in mind however, that since the JSON is being sent through a header, you'll be limited by the **8kb header size cap of HTTP.** _So you should paint your colors wisely._
 
 
 
