@@ -24,7 +24,7 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 
 * If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks), and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain **local.**
 
-* To **add more tracks** to your node, please visit our Mapping article.
+* To **add more tracks** to your node, please visit our [Mapping article.](https://github.com/aledotcv/tempobeast/wiki/Mapping)
 
 ## Be a responsible node owner
 Our TEMPOBEAST client will not artificially limit you on regards of how long your tracks, or maps can be. Feel free to create 3 hours long levels. However, a player using limited internet connection may not be happy to stumble across a +15MB audio download. 
