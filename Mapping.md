@@ -48,6 +48,8 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 
 **3. Avoid mapping too close to the edges of your screen,** as it may make notes unreachable for certain players.
 
+**4. If after selecting the level on the main menu either to play/map** and attempting to do either of both actions, you get sent back to the main menu, this means you're missing something; you might've not added a color for the level in the _color.json_ file, the track may not be accessible, or _map.json_ may be missing.
+
 
 ## Scores
 **When a level is started,** the values of all kinds of scores will be calculated by the score calculator.
