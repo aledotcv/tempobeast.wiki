@@ -18,7 +18,7 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 
 4. **Run** the _music.js_ file.
 
-5. Your server should be running in localhost, please visit our Connect to a Node article for more details on connecting to your node from the client.
+5. Your server should be running in localhost, please visit our ["How to Play"](https://github.com/aledotcv/tempobeast/wiki/How-to-play) article for more details on connecting to your node from the client.
 
 ## Things to consider
 
