@@ -22,7 +22,7 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 
 ## Previews
 
-**Previews are meant to be short** (about 30 - 50 seconds long) tracks that loop in TEMPOBEAST’s main menu. To specify the tracks you want to use, open the previews.json file in the music folder, and edit it accordingly. Once the client requests a preview, the server will pick one randomly from the JSON file.
+**Previews are meant to be short** (about 30 - 50 seconds long) tracks that loop in TEMPOBEAST’s main menu. To specify the tracks you want to use, open the previews.json file in the music folder, and edit it accordingly. Once the client requests a preview, the server will pick one randomly from the JSON file and send the URL back to the client for download.
 
 
 ## Things to consider
