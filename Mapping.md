@@ -51,7 +51,7 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 
 ## Scores
 **When a level is started,** the values of all kinds of scores will be calculated by the score calculator.
-The max score you can get is **50,000.** The ratings you can get when hitting a note can be:
+The max score you can get is **50,000.** Based on how quickly a player destroys a note, the ratings they'll get can be:
 
 **• Perfect** (worth 50k / the amount of total notes for the level)
 
