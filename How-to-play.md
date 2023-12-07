@@ -14,9 +14,11 @@ If you want to set up your own node, please visit our "Set Up a Node" article - 
 ## Configure the client to your own liking
 
 ![1000012877](https://github.com/aledotcv/tempobeast/assets/105181888/9667e74a-bc31-4b3d-a844-5a74b13d333a)
-The icon to the left (radioactive) will open the Mapper, for more details on that, please consult our "Mapping" article.
-The icon in the middle (pages) will toggle the AMOLED mode on/off, which, when enabled, will set the background color during gameplay to a pitch black.
-The icon to the right, will cycle you through our different player helps. By default, you should be using both Assistant + Cues, which, in my opinion, is the best combo available.
+**The icon on the left side (radioactive)** will open the Mapper, for more details on that, please consult our "Mapping" article.
+
+**The icon in the middle (pages)** will toggle the AMOLED mode on/off, which, when enabled, will set the background color during gameplay to a pitch black.
+
+**The icon on the right side,** will cycle you through our different player helps. By default, you should be using both Assistant + Cues, which, in my opinion, is the best combo available.
 
 ## Game rules
 
