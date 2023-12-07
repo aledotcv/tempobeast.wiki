@@ -54,16 +54,23 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 The max score you can get is **50,000.** The ratings you can get when hitting a note can be:
 
 **• Perfect** (worth 50k / the amount of total notes for the level)
+
 **• Good** (worth 75% of the value for Perfect rating)
+
 **• Bad** (worth 50% of the value for Perfect rating)
+
 **• Missed** (worth 0 points)
 
 The outcomes of a level can be:
 
 **• PLATINUM** (If you reach a perfect 50k points)
+
 **• DIAMOND** (If you reach 49,500 points or more)
+
 **• SILVER** (If you reach 49,000 points or more)
+
 **• GOLD** (If you reach 48,500 points or more)
+
 **• BRONZE** (If you reach 30,000 points or more)
 
 **For now,** stats will not be saved.
