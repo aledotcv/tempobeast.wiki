@@ -28,4 +28,4 @@ If you want to set up your own node, please visit our "Set Up a Node" article - 
 
 3. **For now,** you cannot get a game over. Try to get as much score as possible without missing!
 
-* The BT Sync tool does not necessarily need to be used with BT hardware. If your audio gear requires latency adjustment, wired or not - you can use this tool.
+* The BT Sync tool does not necessarily need to be used with BT hardware. If your audio gear requires latency adjustment - wired or not - you can use this tool.
