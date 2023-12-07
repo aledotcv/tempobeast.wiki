@@ -9,3 +9,5 @@
 * PC Version
 
 * A proper settings menu and less cluttered main menu
+
+* A better level selector
