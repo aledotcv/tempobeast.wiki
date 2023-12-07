@@ -1,6 +1,6 @@
 ## How to
 
-**1. Download and install** the **TEMPOBEAST mobile client** on your Android device. Please refer to our client compatibility article before doing so.
+**1. Download and install** the **TEMPOBEAST mobile client** on your Android device. Please refer to our [client compatibility article](https://github.com/aledotcv/tempobeast/wiki/Client-compatibility) before doing so.
 
 **2. When you open the game for the first time,** you'll be met with the "Connect to a Node" screen. 
 If you want to set up your own node, please visit our "Set Up a Node" article - if you're not interested in doing so, we suggest joining our Discord server (invite link at the bottom of this page) where players may share their nodes, and where you may find our **example node.**
