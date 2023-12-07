@@ -1,0 +1,27 @@
+I'm glad to hear you're interested in setting up a **TEMPOBEAST Node!**
+
+The process is quite simple, and you only need a few things.
+
+## REQUIREMENTS
+1. A NodeJS instance with express
+2. A local network connection (for a local node)
+3. [Our example server node files](https://github.com/aledotcv/tempobeast/)
+
+## How To
+_If you're not aware of how to run a NodeJS server, do a quick search - there's lots of tutorials that will walk you through the process, depending on your OS and configuration._
+
+1. Go to the main page of this repo, and click the green "Code" button.
+
+2. Click "Download ZIP" - extract the downloaded ZIP file.
+
+3. Open/edit the music.js file, you'll need to change the "musicFolder" const so that it points to the location of the music folder that came with the zip.
+
+4. Run the music.js file.
+
+5. Your server should be running in localhost, please visit our Connect to a Node article for more details on connecting to your node from the client.
+
+## Things to consider
+
+* If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks, and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain local.
+
+* To add more tracks to your node, please visit our Mapping article.
