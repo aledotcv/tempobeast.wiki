@@ -20,6 +20,11 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 
 5. Your server should be running in localhost, please visit our ["How to Play"](https://github.com/aledotcv/tempobeast/wiki/How-to-play) article for more details on connecting to your node from the client.
 
+## Previews
+
+**Previews are meant to be short** (about 30 - 50 seconds long) tracks that loop in TEMPOBEAST’s main menu. To specify the tracks you want to use, open the previews.json file in the music folder, and edit it accordingly. Once the client requests a preview, the server will pick one randomly from the JSON file.
+
+
 ## Things to consider
 
 * If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks), and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain **local.**
