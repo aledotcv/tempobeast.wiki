@@ -22,7 +22,7 @@ If you want to set up your own node, please visit our "Set Up a Node" article - 
 
 ## Game rules
 
-1. **Multitouch isn't allowed.** Coordinate your finger movements so that there is never more than a finger tapping the screen.
+1. **Multitouch isn't allowed.** Coordinate your finger movements so that there is never more than _one_ finger tapping the screen.
 
 2. You will only be able to destroy up to **2** notes before your movements are ignored.
 
