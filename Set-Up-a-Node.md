@@ -10,18 +10,21 @@ The process is quite simple, and you only need a few things.
 ## How To
 _If you're not aware of how to run a NodeJS server, do a quick search - there's lots of tutorials that will walk you through the process, depending on your OS and configuration._
 
-1. Go to the main page of this repo, and click the green "Code" button.
+1. [Go to the main page of this repo,](https://github.com/aledotcv/tempobeast/) and click the green "Code" button.
 
-2. Click "Download ZIP" - extract the downloaded ZIP file.
+2. **Click "Download ZIP"** - extract the downloaded ZIP file.
 
-3. Open/edit the music.js file, you'll need to change the "musicFolder" const so that it points to the location of the music folder that came with the zip.
+3. **Open/edit the music.js file,** you'll need to change the _"musicFolder"_ const so that it points to the location of the music folder that came with the zip.
 
-4. Run the music.js file.
+4. **Run** the _music.js_ file.
 
 5. Your server should be running in localhost, please visit our Connect to a Node article for more details on connecting to your node from the client.
 
 ## Things to consider
 
-* If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks, and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain local.
+* If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks), and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain **local.**
 
-* To add more tracks to your node, please visit our Mapping article.
+* To **add more tracks** to your node, please visit our Mapping article.
+
+## For more assistance
+Join our [discord server.](discord.gg/fJTA6bTaDq)
