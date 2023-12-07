@@ -27,4 +27,4 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 * To **add more tracks** to your node, please visit our Mapping article.
 
 ## For more assistance
-Join our [discord server.](discord.gg/fJTA6bTaDq)
+Join our [discord server.](https://discord.gg/fJTA6bTaDq)
