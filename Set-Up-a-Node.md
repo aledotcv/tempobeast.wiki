@@ -29,6 +29,8 @@ _If you're not aware of how to run a NodeJS server, do a quick search - there's 
 
 * If you want your Node to go **public**, there will be more setup needed, such as DNS records (for custom domains), Cloudflare proxying (to maximise speed and mitigate attacks), and port forwarding. If you do _not_ have knowledge on how to deal with the aforementioned aspects, maybe it is wiser for your node to remain **local.**
 
+* The client does not support caching. This means, it will always request the data from your node, and never store anything locally. If you're planning to go public, and want to avoid high bandwidth usage, I advise you set up Cloudflare (which, if properly configured will also help with attack mitigation).
+
 * To **add more tracks** to your node, please visit our [Mapping article.](https://github.com/aledotcv/tempobeast/wiki/Mapping)
 
 ## Be a responsible node owner
