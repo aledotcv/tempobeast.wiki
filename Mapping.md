@@ -16,7 +16,7 @@ To begin your mapping journey, you may want to overwrite one of the example leve
 
 **1. Open info.json and enter the information corresponding to your track.** The track doesn't necessarily need to be hosted by the same server or in the same directory.
 
-**2. If you wish to edit the background color for your level,** open the color.json file and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format.
+**2. If you wish to edit the background color for your level,** open the color.json file and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned in this file - if not assigned, the node will refuse to play the level.
 
 **3. For now,** keep the map.json file as is.
 
