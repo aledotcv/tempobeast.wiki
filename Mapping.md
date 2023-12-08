@@ -61,7 +61,9 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 **1. The Mapper will not** ignore the press of the "Stop" button. I advise you go edit the resulting map.json file and delete the last item to remove this interaction - likewise, you should remove the first Interaction you did to start the mapping process, as it may come off as unexpected for the player. _(Optional but recommended)_
 
 ![Delete the first interaction](https://raw.githubusercontent.com/aledotcv/data/main/wiki/deletefirst.png)
+_Delete the interaction with time 0.0._
 ![Delete the last interaction](https://raw.githubusercontent.com/aledotcv/data/main/wiki/deletelast.png)
+_Delete the last interaction, which should be you pressing the "Stop" button._
 
 
 **2. The client will consider a level as over when the track is done playing - not when the map is.** It is important to stop the mapping before the track is over. Maps going past the track's length will force the score calculator to recalculate, which may result in inaccurate results.
