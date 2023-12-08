@@ -1,4 +1,4 @@
-**TEMPOBEAST** started as a super small hobby project of mine, and as such, was never thought with compatibility as a first degree priority, which is why the client will work best with displays of roughly the same size.
+**TEMPOBEAST** started as a super small hobby project of mine, and as such, was never thought with compatibility as a first degree priority, which is why the client will work best with displays of roughly the same size as my devices'.
 
 _Displays that are 6.0 inches, or smaller, may miss out on certain elements._
 
