@@ -16,7 +16,15 @@ To begin your mapping journey, you may want to overwrite one of the example leve
 
 **1. Open info.json and enter the information corresponding to your track.** The track doesn't necessarily need to be hosted by the same server or in the same directory.
 
+![Select and open info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonpick.png)
+![Edit info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonedit.png)
+
+
 **2. If you wish to edit the background color for your level,** open the color.json file and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned in this file - if not assigned, the node will refuse to play the level.
+
+![Select and open the color.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/colorpick.png)
+![Edit the color.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/coloredit.png)
+
 
 **3. For now,** keep the map.json file as is.
 
@@ -25,11 +33,15 @@ To begin your mapping journey, you may want to overwrite one of the example leve
 
 Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as it will add delay.
 
-**1. Once you open the drop-down within the main menu,** you should be able to see your newly modified track with its ID, track name, and track artist.
+**1. Once you open the drop-down within the main menu,** you should be able to see your newly created/modified track with its ID, track name, and track artist.
+
+![Select the song within the in-game dropdown](https://raw.githubusercontent.com/aledotcv/data/main/wiki/ingamedrop.png)
 
 **2. Select the track** that you're planning to map.
 
 **3. Tap** the radioactive icon
+
+![Open the mapper](https://raw.githubusercontent.com/aledotcv/data/main/wiki/mapperpick.png)
 
 **4. A new screen will appear,** tap anywhere to start mapping.
 
@@ -37,12 +49,20 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 
 **6. The map data will be copied to your clipboard.** Paste it into the map.json file within the folder corresponding to the ID of the track you're mapping.
 
+![Select and open the map.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/mapjsonpick.png)
+![Edit the map.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/mapjsonedit.png)
+
+
 **7. Done!** If everything went as planned, you should now be able to play the level with no issues.
 
 
 ## Things to consider
 
-**1. The Mapper will not** ignore the press of the "Stop" button. I advise you go edit the resulting map.json file and delete the last item to remove this interaction - likewise, you should remove the first Interaction you did to start the mapping process, as it may come off as unexpected for the player.
+**1. The Mapper will not** ignore the press of the "Stop" button. I advise you go edit the resulting map.json file and delete the last item to remove this interaction - likewise, you should remove the first Interaction you did to start the mapping process, as it may come off as unexpected for the player. _(Optional but recommended)_
+
+![Delete the first interaction](https://raw.githubusercontent.com/aledotcv/data/main/wiki/deletefirst.png)
+![Delete the last interaction](https://raw.githubusercontent.com/aledotcv/data/main/wiki/deletelast.png)
+
 
 **2. The client will consider a level as over when the track is done playing - not when the map is.** It is important to stop the mapping before the track is over. Maps going past the track's length will force the score calculator to recalculate, which may result in inaccurate results.
 
