@@ -50,6 +50,7 @@ Before you proceed, ensure you're _not_ using Bluetooth audio while mapping, as 
 **6. The map data will be copied to your clipboard.** Paste it into the map.json file within the folder corresponding to the ID of the track you're mapping.
 
 ![Select and open the map.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/mapjsonpick.png)
+_Ensure map.json is empty before pasting in the new content!_
 ![Edit the map.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/mapjsonedit.png)
 
 
