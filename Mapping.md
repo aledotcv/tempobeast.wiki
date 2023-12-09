@@ -3,10 +3,10 @@
 ## How to add tracks
 If you visit our [example node files,](https://github.com/aledotcv/tempobeast/) you will see that the structure of the track levels is rather basic.
 A level consists of:
-• A map.json file
-• An info.json file
-• An optional track.ogg file (optional since it doesn't need to be in the same folder as the other files, an **OGG Vorbis** audio file must be specified within info.json.
-• An optional fx.json file
+* A map.json file
+* An info.json file
+* An optional track.ogg file (optional since it doesn't need to be in the same folder as the other files, an **OGG Vorbis** audio file must be specified within info.json.
+* An optional fx.json file
 
 Likewise, we will need to take the color.json file within the root of the "music" folder into consideration.
 
