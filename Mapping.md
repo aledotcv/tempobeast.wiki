@@ -14,7 +14,7 @@ Every level folder within the music folder **must have a number for a name.** Th
 
 To begin your mapping journey, you may want to overwrite one of the example levels we offer you.
 
-**1. Open info.json and enter the information corresponding to your track.** The track doesn't necessarily need to be hosted by the same server or in the same directory.
+**1. Open info.json and enter the information corresponding to your track.** The track doesn't necessarily need to be hosted by the same server or in the same directory. The track **must be an OGG Vorbis file**.
 
 ![Select and open info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonpick.png)
 ![Edit info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonedit.png)
