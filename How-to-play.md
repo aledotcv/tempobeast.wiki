@@ -24,7 +24,7 @@ If you want to set up your own node, please visit our "Set Up a Node" article - 
 
 1. **Multitouch isn't allowed.** Coordinate your finger movements so that there is never more than _one_ finger tapping the screen.
 
-2. You will only be able to destroy up to **2** notes before your movements are ignored.
+2. You will only be able to destroy up to **2** notes before your movements are ignored. Lift your finger after destroying a note to prevent this.
 
 3. **For now,** you cannot get a game over. Try to get as much score as possible without missing!
 
