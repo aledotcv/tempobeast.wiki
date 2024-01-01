@@ -1,8 +1,11 @@
 ## Will you be adding more note types?
-My vision of TEMPOBEAST is for it to be a simple game, easy to pick up game. Adding note types isn't out of scope, but it is certainly not within my near roadmap.
+My vision of TEMPOBEAST is for it to be a simple, easy to pick up game. Adding note types isn't out of scope, but it is certainly not within my near future roadmap.
 
 ## Will there be a PC version?
 I do have plans to make a PC version of TEMPOBEAST. In the meantime, I suppose an emulator could do the trick.
+
+## Will there be an iOS version?
+I do not have plans to make an iOS version of TEMPOBEAST. As far as my knowledge goes, that'd require me to either, get a Mac, or emulate a Mac just to build the client - and I am not sure about how easy side loading apps to iOS is right now.
 
 ## Can I support the project?
 By playing, creating, or hosting you're already supporting TEMPOBEAST enough. If you however decide you want to support the project financially, please use itch.io's "set a price" feature to achieve this. Or, you may stay tuned for more games of mine through my [itch.io](http://aledotcv.itch.io) page, which is another way of showing support. Thank you.
