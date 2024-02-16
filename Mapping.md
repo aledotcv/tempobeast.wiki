@@ -8,8 +8,6 @@ A level consists of:
 * An optional track.ogg file (optional since it doesn't need to be in the same folder as the other file. An **OGG Vorbis** audio file must stil be specified within info.json.
 * An optional fx.json file
 
-Likewise, we will need to take the color.json file within the root of the "music" folder into consideration.
-
 Every level folder within the music folder **must have a number for a name.** This number will be used as the _track ID._ Using characters other than numbers may cause errors.
 
 To begin your mapping journey, you may want to overwrite one of the example levels we offer you.
@@ -20,11 +18,8 @@ To begin your mapping journey, you may want to overwrite one of the example leve
 ![Edit info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonedit.png)
 
 
-**2. If you wish to edit the background color for your level,** open the color.json file and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned in this file - if not assigned, the node will refuse to play the level.
-
-![Select and open the color.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/colorpick.png)
-![Edit the color.json file](https://raw.githubusercontent.com/aledotcv/data/main/wiki/coloredit.png)
-
+**2. If you wish to edit the background color for your level,** change the color property in classroom and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned in this file - if not assigned, the node will refuse to play the level.
+6
 
 **3. For now,** keep the map.json file as is.
 
