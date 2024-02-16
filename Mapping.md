@@ -18,8 +18,8 @@ To begin your mapping journey, you may want to overwrite one of the example leve
 ![Edit info.json](https://raw.githubusercontent.com/aledotcv/data/main/wiki/infojsonedit.png)
 
 
-**2. If you wish to edit the background color for your level,** change the color property in classroom and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned in this file - if not assigned, the node will refuse to play the level.
-6
+**2. If you wish to edit the background color for your level,** change the color property in info.json and edit the key corresponding to the track ID. Ensure the color you're trying to use comes in HEX format. Every level MUST have a color assigned - if not assigned, the node will refuse to play the level.
+
 
 **3. For now,** keep the map.json file as is.
 
@@ -67,7 +67,7 @@ _Delete the last interaction, which should be you pressing the "Stop" button._
 
 **3. Avoid mapping too close to the edges of your screen,** as it may make notes unreachable for certain players.
 
-**4. If after selecting the level on the main menu either to play/map** and attempting to do either of both actions, you get sent back to the main menu, this means you're missing something; you might've not added a color for the level in the _color.json_ file, the track may not be accessible, or _map.json_ may be missing.
+**4. If after selecting the level on the main menu either to play/map** and attempting to do either of both actions, you get sent back to the main menu, this means you're missing something; you might've not added a color for the level in the _info.json_ file, the track may not be accessible, or _map.json_ may be missing.
 
 
 ## Scores
