@@ -3,6 +3,7 @@ My vision of TEMPOBEAST is for it to be a simple, easy to pick up game. Adding n
 
 ## Will there be a PC version?
 I do have plans to make a PC version of TEMPOBEAST. In the meantime, I suppose an emulator could do the trick.
+UPDATE: A new flavor of TEMPOBEAST is now available for PC. Try MASH today. [https://aledotcv.itch.io/tempobeast-mash](https://aledotcv.itch.io/tempobeast-mash)
 
 ## Will there be an iOS version?
 I do not have plans to make an iOS version of TEMPOBEAST. As far as my knowledge goes, that'd require me to either, get a Mac, or emulate a Mac just to build the client - and I am not sure about how easy side loading apps to iOS is right now.
