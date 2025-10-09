@@ -26,14 +26,14 @@
 ## 6. Get creative
 * If you added effects, they'll show below the mapping controls.
 * Change type: Color or Speed.
-* Color: use the color picker or enter a 6-digit hex. Background colors in-game will change at the effect's timestamp.
-* Speed: enter a value between 1.0 and 2.0 (speed at which notes will reach the perfect zone).
+* **Color:** use the color picker or enter a 6-digit hex. Background colors in-game will change at the effect's timestamp.
+* **Speed:** enter a value between 1.0 and 2.0 (speed at which notes will reach the perfect zone).
 * **WAIT!** If you are planning to change speed, do not add new notes for at least 2 seconds after the effect is created. Changing speed while notes are on screen will force them to reposition to account for the new timing.
 
 ## 7. Review output
 
 ## 8. Export your files
-* You have two options.
+You have two options:
 * Copy/Download each JSON individually.
 * Download All as ZIP (Mash only), which will give you a ready-to-import file. Just enter the in-game track selector while offline and hit the top left import button.
 
