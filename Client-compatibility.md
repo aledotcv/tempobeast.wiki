@@ -17,6 +17,5 @@ If you're planning to map levels publicly, however, I strongly advise your devic
 6. Samsung A14
 
 ## Emulators that have been tested
-1. Bluestacks
-Must set up a custom display resolution using the emulator settings: 1080x2340 with 498 DPI
+1. Bluestacks: Must set up a custom display resolution using the emulator settings: 1080x2340 with 498 DPI
 
