@@ -4,9 +4,7 @@ _Displays that are 6.0 inches, or smaller, may miss out on certain elements._
 
 **6.x inches displays with a 1080x2400 resolution or higher are ideal for TEMPOBEAST.**
 
-_Bigger displays or higher resolutions, while not tested by me, may work fine._
-
-If you're planning to map levels publicly, however, I strongly advise your device adheres to the ideal display size/resolution, as anything bigger may cause notes to go slightly off-screen on devices smaller than yours.
+If you're planning to map flow levels publicly, however, I strongly advise your device adheres to the ideal display size/resolution, as anything bigger may cause notes to go slightly off-screen on devices smaller than yours. Mash gamemode is not under this constraint.
 
 ## Devices that have been tested and work fine
 1. POCO X3 Pro (1080x2400)
